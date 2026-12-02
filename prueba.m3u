@@ -15,5 +15,7 @@ https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 https://stream.esradioecuador.com/hls-abr/stream_720p.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/2/2/chavo-del-8-logo-png_seeklogo-29232.png",El Chavo TV
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
+#EXTINF:-1 group-title="Eventos",Liverpool vs Sunderland (ESPN3)
+https://ewvz.fubo18.com:443/espn3/mono.m3u8?token=42da66ac488d5273b1ae415b0700984b3ddd6748-52-1796255028-1796237028
 #EXTINF:-1 group-title="Eventos",Barcelona vs Atlético de Madrid (DSports)
-https://bgvnzw5k.fubo18.com:443/dsportsar/mono.m3u8?token=d8cfe05f3a69b581b1b6cc04118eeb325661abf1-5e-1796255251-1796237251
+https://ewvz.fubo18.com:443/dsportsar/mono.m3u8?token=042ad62521159ad83e84ae7ba5e8f0800955832f-21-1796255029-1796237029
