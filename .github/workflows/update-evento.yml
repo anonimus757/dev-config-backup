@@ -13,8 +13,8 @@ on:
         required: true
 concurrency:
   group: update-evento
-    cancel-in-progress: false
-    jobs:
+  cancel-in-progress: false
+jobs:
   update:
     runs-on: ubuntu-latest
     steps:
