@@ -16,12 +16,12 @@ https://stream.esradioecuador.com/hls-abr/stream_720p.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/anonimus757/dev-config-backup/main/el-chavo-tv-logo.png",El Chavo TV
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 #EXTINF:-1 group-title="Eventos",Liverpool vs Sunderland (ESPN3)
-https://c2f2zq.fubo18.com:443/espn3/mono.m3u8?token=ff6691b7001d5a0f3150bd297d1c16fcdda00499-aa-1796257867-1796239867
+https://a2lja3m.fubo18.com:443/espn3/mono.m3u8?token=8409d666e42b2a708162758c4d7be62379f79322-c8-1796259780-1796241780
 #EXTINF:-1 group-title="Eventos",Barcelona vs Atlético de Madrid (DSports)
-https://yxdlc29tzq.fubo18.com:443/dsportsar/mono.m3u8?token=577eb88cb33b7f8f904e8ef2cc23ca9563094b41-4c-1796257868-1796239868
+https://a2lja3m.fubo18.com:443/dsportsar/mono.m3u8?token=9cbe5e3ea24812984f5edf4ac7169cccfdbfe72b-9e-1796259781-1796241781
 #EXTINF:-1 group-title="Eventos",Barcelona vs Atlético de Madrid (ESPN Deportes)
-https://bmf0aw9u.fubo18.com:443/espndeportes/mono.m3u8?token=c56fdd2daee1523fff76d92fbb75d6fa6e1180fd-20-1796257869-1796239869
+https://bgvnzw5k.fubo18.com:443/espndeportes/mono.m3u8?token=b715a5fac59cf787c83fb5fd77b22f1365face0c-e7-1796259782-1796241782
 #EXTINF:-1 group-title="Eventos",Barcelona vs Atlético de Madrid (ESPN2 USA)
-https://dw5pdgvk.fubo18.com:443/espn2_usa/mono.m3u8?token=7ad890c3f452cb566c4e3bfabb1195d1c7b9b3de-76-1796257871-1796239871
+https://bgvnzw5k.fubo18.com:443/espn2_usa/mono.m3u8?token=350ccf5e71b04340ec7dac3dba83b7094b7f805d-ab-1796259783-1796241783
 #EXTINF:-1 group-title="Eventos",Barcelona vs Atlético de Madrid (ESPN+)
-https://65.envivosenhd.beer:443/espnplus5/mono.m3u8?token=de4172d0d4bb8727ea9b36933c560aec3ff61c41-1c-1796257871-1796239871
+https://65.envivosenhd.beer:443/espnplus5/mono.m3u8?token=ba0522eec1774a9e4694937c19505d51a2bc103a-19-1796259784-1796241784
