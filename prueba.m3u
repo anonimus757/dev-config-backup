@@ -5,7 +5,7 @@ https://cdndirector.dailymotion.com/cdn/live/video/x7wijay.m3u8?sec=qL2FH2LQ6ncB
 https://jireh-7-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/ecuavisa/livestream0/chunks.m3u8?dpssid=1312407aa9fde392c6016cf1&sid=7c20f41f133ea27c79fb2d10&ndvc=1
 #EXTINF:-1 tvg-logo="https://www.ecuaplay.online/imagen/teleamazonas.png",Teleamazonas
 http://157.100.248.242:8080/TeleamazonasHD/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Oromar TV
+#EXTINF:-1 tvg-logo="https://www.ecuaplay.online/imagen/oromartv.png",Oromar TV
 https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
 #EXTINF:-1,RTS
 https://d3gvt0njrn7imx.cloudfront.net/0_3/index.m3u8
