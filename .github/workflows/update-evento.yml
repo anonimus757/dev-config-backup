@@ -3,6 +3,14 @@ name: Update Evento
 on:
   repository_dispatch:
     types: [update-evento]
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "Nombre del evento"
+        required: true
+      url:
+        description: "URL m3u8"
+        required: true
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -10,8 +18,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Update prueba.m3u event entry
         env:
-          EVENT_NAME: ${{ github.event.client_payload.name }}
-          EVENT_URL: ${{ github.event.client_payload.url }}
+          EVENT_NAME: ${{ github.event.client_payload.name || github.event.inputs.name }}
+          EVENT_URL: ${{ github.event.client_payload.url || github.event.inputs.url }}
         run: |
           python3 - <<'PY'
           import os, re
