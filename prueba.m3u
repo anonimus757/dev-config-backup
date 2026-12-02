@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://www.ecuaplay.online/imagen/tc.jpg",TC Televisión
-https://cdndirector.dailymotion.com/cdn/live/video/x7wijay.m3u8?sec=u0ciPoGZQ0fRa9HYXsL3841ENm0M6MAfyg5EwCi0PLMfUCbMk5gKt-I28tNhQ2Ci2nPmaeDuaK5_gXh4puQNm02Dd5VXbcDqcXKCCQWnC7w&dmTs=79055&dmV1st=D65FFF671F2643D9A470BA73E1A5C419
+https://cdndirector.dailymotion.com/cdn/live/video/x7wijay.m3u8?sec=OEM7pAIHT2A4Mm9CjKsYevWbf19Mu1OykgtlWR0OueD5IYnjUgPRf--0DWt2qGmrGce4n0MJzy9RKGt9W91jmn_m8npkVFODbe-AOGLeDXk&dmTs=79055&dmV1st=D65FFF671F2643D9A470BA73E1A5C419
 #EXTINF:-1 tvg-logo="https://www.ecuaplay.online/imagen/ecuavisa.jpg",Ecuavisa
 https://jireh-7-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/ecuavisa/livestream0/chunks.m3u8?dpssid=df5ef9a8acb04db5bd63597c&sid=dabd8fdd2aaf437801ebd5fc&ndvc=1
 #EXTINF:-1 tvg-logo="https://www.ecuaplay.online/imagen/teleamazonas.png",Teleamazonas
