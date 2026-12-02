@@ -49,13 +49,12 @@ jobs:
                         if j + 1 < len(out):
                             out[j+1] = tc_url
                             print("updated TC")
-                        break
-          if rebuild:
-              events = json.loads(events_json)
-              for ev in events:
-                  out.append(f'#EXTINF:-1 group-title="Eventos",{ev["name"]}')
-                  out.append(ev["url"])
-              print("rebuilt eventos:", len(events))
+                    break
+      if rebuild:
+          events = json.loads(events_json)
+          for ev in events:
+              out.append(f'#EXTINF:-1 group-title="Eventos",{ev["name"]}')
+              out.append(ev["url"]              print("rebuilt eventos:", len(events))
           elif name and url:
               out.append(f'#EXTINF:-1 group-title="Eventos",{name}')
               out.append(url)
