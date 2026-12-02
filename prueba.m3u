@@ -13,5 +13,5 @@ https://d3gvt0njrn7imx.cloudfront.net/0_3/index.m3u8
 https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 #EXTINF:-1 tvg-logo="https://www.ecuaplay.online/imagen/gamavison.png",Gama TV
 https://stream.esradioecuador.com/hls-abr/stream_720p.m3u8
-#EXTINF:-1,El Chavo TV
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/2/2/chavo-del-8-logo-png_seeklogo-29232.png",El Chavo TV
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
