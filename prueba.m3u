@@ -15,13 +15,13 @@ https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 https://stream.esradioecuador.com/hls-abr/stream_720p.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/anonimus757/dev-config-backup/main/el-chavo-tv-logo.png",El Chavo TV
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
-#EXTINF:-1 group-title="Eventos",Liverpool vs Sunderland (ESPN3)
-https://a2lja3m.fubo18.com:443/espn3/mono.m3u8?token=8409d666e42b2a708162758c4d7be62379f79322-c8-1796259780-1796241780
-#EXTINF:-1 group-title="Eventos",Barcelona vs Atlético de Madrid (DSports)
-https://a2lja3m.fubo18.com:443/dsportsar/mono.m3u8?token=9cbe5e3ea24812984f5edf4ac7169cccfdbfe72b-9e-1796259781-1796241781
-#EXTINF:-1 group-title="Eventos",Barcelona vs Atlético de Madrid (ESPN Deportes)
-https://bgvnzw5k.fubo18.com:443/espndeportes/mono.m3u8?token=b715a5fac59cf787c83fb5fd77b22f1365face0c-e7-1796259782-1796241782
-#EXTINF:-1 group-title="Eventos",Barcelona vs Atlético de Madrid (ESPN2 USA)
-https://bgvnzw5k.fubo18.com:443/espn2_usa/mono.m3u8?token=350ccf5e71b04340ec7dac3dba83b7094b7f805d-ab-1796259783-1796241783
-#EXTINF:-1 group-title="Eventos",Barcelona vs Atlético de Madrid (ESPN+)
-https://65.envivosenhd.beer:443/espnplus5/mono.m3u8?token=ba0522eec1774a9e4694937c19505d51a2bc103a-19-1796259784-1796241784
+#EXTINF:-1 group-title="Eventos",🔴 | Live Liverpool vs Sunderland (ESPN3)
+https://bmf0aw9u.fubo18.com:443/espn3/mono.m3u8?token=cba03eaae02908c101f5c50b02a56808f35a5c4f-c4-1796259901-1796241901
+#EXTINF:-1 group-title="Eventos",⏰ | 3:30 Barcelona vs Atlético de Madrid (DSports)
+https://am91cm5leq.fubo18.com:443/dsportsar/mono.m3u8?token=ad4a86d55a9ffe2c5fcc371500b7d1b3dfcc8a8e-3c-1796259902-1796241902
+#EXTINF:-1 group-title="Eventos",⏰ | 3:30 Barcelona vs Atlético de Madrid (ESPN Deportes)
+https://bmf0aw9u.fubo18.com:443/espndeportes/mono.m3u8?token=c7f38a06a22fcfb51f97c34a643ed9b71ef46297-9c-1796259903-1796241903
+#EXTINF:-1 group-title="Eventos",⏰ | 3:30 Barcelona vs Atlético de Madrid (ESPN2 USA)
+https://y2fzdgxl.fubo18.com:443/espn2_usa/mono.m3u8?token=1c63780478d7bfe3a94a1cf03f2d0b699a5f6f31-92-1796259905-1796241905
+#EXTINF:-1 group-title="Eventos",⏰ | 3:30 Barcelona vs Atlético de Madrid (ESPN+)
+https://65.envivosenhd.beer:443/espnplus5/mono.m3u8?token=3dc59c896bee0ea941d440c15e4f1b8880bd4bc8-6b-1796259906-1796241906
