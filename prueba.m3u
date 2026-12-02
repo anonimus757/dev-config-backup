@@ -15,5 +15,13 @@ https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 https://stream.esradioecuador.com/hls-abr/stream_720p.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/2/2/chavo-del-8-logo-png_seeklogo-29232.png",El Chavo TV
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
+#EXTINF:-1 group-title="Eventos",Liverpool vs Sunderland (ESPN3)
+https://c2f2zq.fubo18.com:443/espn3/mono.m3u8?token=ff6691b7001d5a0f3150bd297d1c16fcdda00499-aa-1796257867-1796239867
 #EXTINF:-1 group-title="Eventos",Barcelona vs Atlético de Madrid (DSports)
-https://ewvz.fubo18.com:443/dsportsar/mono.m3u8?token=61eb12c55cb7485ba9e733fe295b426699e5cec5-10-1796257274-1796239274
+https://yxdlc29tzq.fubo18.com:443/dsportsar/mono.m3u8?token=577eb88cb33b7f8f904e8ef2cc23ca9563094b41-4c-1796257868-1796239868
+#EXTINF:-1 group-title="Eventos",Barcelona vs Atlético de Madrid (ESPN Deportes)
+https://bmf0aw9u.fubo18.com:443/espndeportes/mono.m3u8?token=c56fdd2daee1523fff76d92fbb75d6fa6e1180fd-20-1796257869-1796239869
+#EXTINF:-1 group-title="Eventos",Barcelona vs Atlético de Madrid (ESPN2 USA)
+https://dw5pdgvk.fubo18.com:443/espn2_usa/mono.m3u8?token=7ad890c3f452cb566c4e3bfabb1195d1c7b9b3de-76-1796257871-1796239871
+#EXTINF:-1 group-title="Eventos",Barcelona vs Atlético de Madrid (ESPN+)
+https://65.envivosenhd.beer:443/espnplus5/mono.m3u8?token=de4172d0d4bb8727ea9b36933c560aec3ff61c41-1c-1796257871-1796239871
