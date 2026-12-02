@@ -1,0 +1,42 @@
+---
+name: Update Evento
+on:
+  repository_dispatch:
+    types: [update-evento]
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update prueba.m3u event entry
+        env:
+          EVENT_NAME: ${{ github.event.client_payload.name }}
+          EVENT_URL: ${{ github.event.client_payload.url }}
+        run: |
+          python3 - <<'PY'
+          import os, re
+          name = os.environ["EVENT_NAME"]
+          url = os.environ["EVENT_URL"]
+          p = "prueba.m3u"
+          text = open(p, encoding="utf-8").read()
+          lines = text.splitlines()
+          out = []
+          i = 0
+          while i < len(lines):
+              if lines[i].startswith('#EXTINF:') and 'group-title="Eventos"' in lines[i] and name in lines[i]:
+                  i += 2
+                  continue
+              out.append(lines[i])
+              i += 1
+          out.append(f'#EXTINF:-1 group-title="Eventos",{name}')
+          out.append(url)
+          open(p, "w", encoding="utf-8").write("\n".join(out) + "\n")
+          print("updated", name)
+          PY
+      - name: Commit
+        run: |
+          git config user.name "anonimus757"
+          git config user.email "adritiktokmonetiza@gmail.com"
+          git add prueba.m3u
+          git diff --cached --quiet || git commit -m "Update evento"
+          git push
