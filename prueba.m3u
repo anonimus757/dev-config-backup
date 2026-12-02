@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1,TC Televisión
+https://cdndirector.dailymotion.com/cdn/live/video/x7wijay.m3u8?sec=7iW5jLgc5QvCtp_AP4brYMHWzZYBuL-wlY5-JwWK9AiQeQA9ScVZko1wj2QlJl1izl9Aww6XXDtHuAYkUTItggyBnVKlYlPS3OpZHmwGDh8&dmTs=79055&dmV1st=D65FFF671F2643D9A470BA73E1A5C419
+#EXTINF:-1,Ecuavisa
+https://redirector.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8
