@@ -11,7 +11,10 @@ on:
       url:
         description: "URL m3u8"
         required: true
-jobs:
+concurrency:
+  group: update-evento
+    cancel-in-progress: false
+    jobs:
   update:
     runs-on: ubuntu-latest
     steps:
