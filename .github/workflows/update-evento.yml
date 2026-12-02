@@ -30,17 +30,18 @@ jobs:
           name = os.environ.get("EVENT_NAME") or ""
           url = os.environ.get("EVENT_URL") or ""
           events_json = os.environ.get("EVENTS_JSON") or ""
+          rebuild = bool(events_json and events_json != "null" and events_json != "")
           p = "prueba.m3u"
           lines = open(p, encoding="utf-8").read().splitlines()
           out = []
           i = 0
           while i < len(lines):
-              if lines[i].startswith('#EXTINF:') and 'group-title="Eventos"' in lines[i]:
+              if lines[i].startswith('#EXTINF:') and 'group-title="Eventos"' in lines[i] and (rebuild or (name and name in lines[i])):
                   i += 2
                   continue
               out.append(lines[i])
               i += 1
-          if events_json and events_json != "null" and events_json != "":
+          if rebuild:
               events = json.loads(events_json)
               for ev in events:
                   out.append(f'#EXTINF:-1 group-title="Eventos",{ev["name"]}')
