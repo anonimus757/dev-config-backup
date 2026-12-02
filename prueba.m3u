@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-logo="https://www.ecuaplay.online/imagen/tc.jpg",TC Televisión
 https://cdndirector.dailymotion.com/cdn/live/video/x7wijay.m3u8?sec=OEM7pAIHT2A4Mm9CjKsYevWbf19Mu1OykgtlWR0OueD5IYnjUgPRf--0DWt2qGmrGce4n0MJzy9RKGt9W91jmn_m8npkVFODbe-AOGLeDXk&dmTs=79055&dmV1st=D65FFF671F2643D9A470BA73E1A5C419
 #EXTINF:-1 tvg-logo="https://www.ecuaplay.online/imagen/ecuavisa.jpg",Ecuavisa
-https://jireh-9-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/ecuavisa/livestream0/chunks.m3u8?dpssid=332ff201b76ae8ece0cdc78c&sid=0ca5355e9183beacdea415f1&ndvc=1
+https://jireh-5-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/ecuavisa/livestream0/chunks.m3u8?dpssid=a7f8828d735604a585384061&sid=bd4a4761126369c936d73f5a&ndvc=1
 #EXTINF:-1 tvg-logo="https://www.ecuaplay.online/imagen/teleamazonas.png",Teleamazonas
 http://157.100.248.242:8080/TeleamazonasHD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://www.ecuaplay.online/imagen/oromartv.png",Oromar TV
