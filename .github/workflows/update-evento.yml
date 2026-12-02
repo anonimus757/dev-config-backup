@@ -56,4 +56,3 @@ jobs:
           git add prueba.m3u
           git diff --cached --quiet || git commit -m "Update evento"
           git push
----
