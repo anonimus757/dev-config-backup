@@ -2,7 +2,7 @@
 name: Update Evento
 on:
   repository_dispatch:
-    types: [update-evento]
+    types: [update-evento, update-eventos]
   workflow_dispatch:
     inputs:
       name:
@@ -20,26 +20,34 @@ jobs:
         env:
           EVENT_NAME: ${{ github.event.client_payload.name || github.event.inputs.name }}
           EVENT_URL: ${{ github.event.client_payload.url || github.event.inputs.url }}
+          EVENTS_JSON: ${{ toJson(github.event.client_payload.events) }}
         run: |
           python3 - <<'PY'
-          import os, re
-          name = os.environ["EVENT_NAME"]
-          url = os.environ["EVENT_URL"]
+          import os, json
+          name = os.environ.get("EVENT_NAME") or ""
+          url = os.environ.get("EVENT_URL") or ""
+          events_json = os.environ.get("EVENTS_JSON") or ""
           p = "prueba.m3u"
-          text = open(p, encoding="utf-8").read()
-          lines = text.splitlines()
+          lines = open(p, encoding="utf-8").read().splitlines()
           out = []
           i = 0
           while i < len(lines):
-              if lines[i].startswith('#EXTINF:') and 'group-title="Eventos"' in lines[i] and name in lines[i]:
+              if lines[i].startswith('#EXTINF:') and 'group-title="Eventos"' in lines[i]:
                   i += 2
                   continue
               out.append(lines[i])
               i += 1
-          out.append(f'#EXTINF:-1 group-title="Eventos",{name}')
-          out.append(url)
+          if events_json and events_json != "null" and events_json != "":
+              events = json.loads(events_json)
+              for ev in events:
+                  out.append(f'#EXTINF:-1 group-title="Eventos",{ev["name"]}')
+                  out.append(ev["url"])
+              print("rebuilt eventos:", len(events))
+          elif name and url:
+              out.append(f'#EXTINF:-1 group-title="Eventos",{name}')
+              out.append(url)
+              print("updated", name)
           open(p, "w", encoding="utf-8").write("\n".join(out) + "\n")
-          print("updated", name)
           PY
       - name: Commit
         run: |
@@ -48,3 +56,4 @@ jobs:
           git add prueba.m3u
           git diff --cached --quiet || git commit -m "Update evento"
           git push
+---
