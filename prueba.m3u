@@ -1,8 +1,8 @@
 #EXTM3U
 #EXTINF:-1 group-title="🇪🇨 | ECUADOR" tvg-logo="https://www.ecuaplay.online/imagen/tc.jpg",TC Televisión
-https://cdndirector.dailymotion.com/cdn/live/video/x7wijay.m3u8?sec=d_eTXXZfgJk4BZDI_cvymDbrsmdX9Va_7IoxY9ZrOhNtt-O2VaK9uzcL6IHAtwvattN8CiSdQmL6GitoC7TG8IhGcaCcPjl55ntgijlkOuw&dmTs=31145&dmV1st=F0FC45636AC0EFD07F732C73FF794D1B
+https://cdndirector.dailymotion.com/cdn/live/video/x7wijay.m3u8?sec=0566VBlJSF3aLKesQoWwajGvUj6P_BiNSsJC_gQIp_sXQanG9xIwG2BNHtMBK-S8QF3t7dsMs2lzz7_QutOW-r6sQiOBI6XgKtH9JflYyBk&dmTs=323023&dmV1st=6C906FC64F68BC0D977BB3BD8C36DAB3
 #EXTINF:-1 group-title="🇪🇨 | ECUADOR" tvg-logo="https://www.ecuaplay.online/imagen/ecuavisa.jpg",Ecuavisa
-https://jireh-8-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/ecuavisa/livestream0/chunks.m3u8?dpssid=78bb115ceb5877f96f719321&sid=0eb579fa1b4483cdf9e7fdb1&ndvc=1
+https://jireh-5-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/ecuavisa/livestream0/chunks.m3u8?dpssid=97ca56151d2e99564145d1ed&sid=fb4f1f28da4daa47be485607&ndvc=1
 #EXTINF:-1 group-title="🇪🇨 | ECUADOR" tvg-logo="https://www.ecuaplay.online/imagen/teleamazonas.png",Teleamazonas
 http://157.100.248.242:8080/TeleamazonasHD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="🇪🇨 | ECUADOR" tvg-logo="https://www.ecuaplay.online/imagen/oromartv.png",Oromar TV
