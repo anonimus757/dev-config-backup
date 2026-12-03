@@ -15,22 +15,14 @@ https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 https://stream.esradioecuador.com/hls-abr/stream_720p.m3u8
 #EXTINF:-1 group-title="🇪🇨 | ECUADOR" tvg-logo="https://raw.githubusercontent.com/anonimus757/dev-config-backup/main/el-chavo-tv-logo.png",El Chavo TV
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
-#EXTINF:-1 group-title="Eventos",⏰ | 8:00 CS Cartagines vs LD Alajuelense (Disney+)
-https://y2fzdgxl.fubo18.com:443/disney4/mono.m3u8?token=66f593320b22303ee827db96d6096f05be6c785f-16-1796283906-1796265906
-#EXTINF:-1 group-title="Eventos",⏰ | 8:30 Atlético Nacional vs Independiente Santa Fe (Win Sports+)
-https://bgvnzw5k.fubo18.com:443/winsportsplus/mono.m3u8?token=297f98462ed6c8704d053456571b1626e2d9a0eb-28-1796283907-1796265907
-#EXTINF:-1 group-title="Eventos",⏰ | 8:30 Atlético Nacional vs Independiente Santa Fe (WINPLUS)
-https://65.envivosenhd.beer:443/winplus/mono.m3u8?token=19d8d6b42fc2610608cd939a0273677666540e04-ce-1796283908-1796265908
-#EXTINF:-1 group-title="Eventos",⏰ | 8:30 St. Louis City vs Los Angeles FC (MLS2)
-https://65.envivosenhd.beer:443/mls2/mono.m3u8?token=24680fd60a17bfd6d039cb8cd40e47c1c1b8213c-d5-1796283908-1796265908
 #EXTINF:-1 group-title="Eventos",⏰ | 9:00 Toluca vs Cruz Azul (TUDN USA HD)
-https://bmf0aw9u.fubo18.com:443/foxone1/mono.m3u8?token=bc2b7a40b83feaa54af6c66e826edfcdc8120d5f-73-1796283909-1796265909
+https://y2fzdgxl.fubo18.com:443/foxone1/mono.m3u8?token=bc08bf551dcabd6f23b537ddd1ee574bd2e6a9cd-63-1796287503-1796269503
 #EXTINF:-1 group-title="Eventos",⏰ | 9:00 Toluca vs Cruz Azul (AZTECA7)
-https://65.envivosenhd.beer:443/azteca7/mono.m3u8?token=f32ae8287c1e0d2a6631f298e30bacf373f3dc41-da-1796283911-1796265911
+https://65.envivosenhd.beer:443/azteca7/mono.m3u8?token=9417ab552b4ab6cf13d0dea6d796445cb4474a10-9-1796287507-1796269507
 #EXTINF:-1 group-title="Eventos",⏰ | 9:00 Toluca vs Cruz Azul (FOXONE7)
-https://65.envivosenhd.beer:443/foxone7/mono.m3u8?token=d374b4e85adc5a793822191223acb1eae2e790e6-bd-1796283912-1796265912
+https://65.envivosenhd.beer:443/foxone7/mono.m3u8?token=7e223bbc538ef85abcbea24ed24c5c6ad77c8ba1-57-1796287508-1796269508
 #EXTINF:-1 group-title="Eventos",⏰ | 10:00 SJ Earthquakes vs Houston Dynamo (MLS3)
-https://65.envivosenhd.beer:443/mls3/mono.m3u8?token=dffb10534b2b32918ec52cb09cedd5613e647d7d-10-1796283912-1796265912
+https://65.envivosenhd.beer:443/mls3/mono.m3u8?token=8ddce2acad47360d71ad953613ca72120019f067-a8-1796287508-1796269508
 #EXTINF:-1 group-title="Eventos",🔶 | FINALIZADO Hull City vs Nottingham Forest (Disney+)
 https://bgvnzw5k.fubo18.com:443/disney4/mono.m3u8?token=aff7090e90b47d3f481f5fdd011d99547fdd26a2-fa-1796261009-1796243009
 #EXTINF:-1 group-title="Eventos",🔶 | FINALIZADO Hull City vs Nottingham Forest (DISNEY6)
@@ -161,3 +153,11 @@ https://65.envivosenhd.beer:443/amazon1/mono.m3u8?token=adfb509738a91d2a4a4bb3ab
 https://65.envivosenhd.beer:443/sportv1/mono.m3u8?token=c3e4a8d4202ccfd93b8b214daa1785b208009f31-66-1796280313-1796262313
 #EXTINF:-1 group-title="Eventos",🔶 | FINALIZADO Athletico-PR vs São Paulo (PREMIERE8)
 https://65.envivosenhd.beer:443/premiere8/mono.m3u8?token=64ee55c68ad1b8693866beea69d14c77dd27ffd6-74-1796280314-1796262314
+#EXTINF:-1 group-title="Eventos",🔶 | FINALIZADO CS Cartagines vs LD Alajuelense (Disney+)
+https://y2fzdgxl.fubo18.com:443/disney4/mono.m3u8?token=66f593320b22303ee827db96d6096f05be6c785f-16-1796283906-1796265906
+#EXTINF:-1 group-title="Eventos",🔶 | FINALIZADO Atlético Nacional vs Independiente Santa Fe (Win Sports+)
+https://bgvnzw5k.fubo18.com:443/winsportsplus/mono.m3u8?token=297f98462ed6c8704d053456571b1626e2d9a0eb-28-1796283907-1796265907
+#EXTINF:-1 group-title="Eventos",🔶 | FINALIZADO Atlético Nacional vs Independiente Santa Fe (WINPLUS)
+https://65.envivosenhd.beer:443/winplus/mono.m3u8?token=19d8d6b42fc2610608cd939a0273677666540e04-ce-1796283908-1796265908
+#EXTINF:-1 group-title="Eventos",🔶 | FINALIZADO St. Louis City vs Los Angeles FC (MLS2)
+https://65.envivosenhd.beer:443/mls2/mono.m3u8?token=24680fd60a17bfd6d039cb8cd40e47c1c1b8213c-d5-1796283908-1796265908
