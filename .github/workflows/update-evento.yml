@@ -2,7 +2,7 @@
 name: Update Evento
 on:
   repository_dispatch:
-    types: [update-evento, update-eventos, update-tc]
+    types: [update-evento, update-eventos, update-tc, update-canales]
   workflow_dispatch:
     inputs:
       name:
@@ -25,6 +25,7 @@ jobs:
           EVENT_URL: ${{ github.event.client_payload.url || github.event.inputs.url }}
           EVENTS_JSON: ${{ toJson(github.event.client_payload.events) }}
           TC_URL: ${{ github.event.client_payload.tc_url }}
+          EC_URL: ${{ github.event.client_payload.ecuavisa_url }}
         run: |
           python3 - <<'PY'
           import os, json
@@ -32,6 +33,7 @@ jobs:
           url = os.environ.get("EVENT_URL") or ""
           events_json = os.environ.get("EVENTS_JSON") or ""
           tc_url = os.environ.get("TC_URL") or ""
+          ec_url = os.environ.get("EC_URL") or ""
           rebuild = bool(events_json and events_json != "null" and events_json != "")
           p = "prueba.m3u"
           lines = open(p, encoding="utf-8").read().splitlines()
@@ -49,6 +51,13 @@ jobs:
                       if j + 1 < len(out):
                           out[j+1] = tc_url
                           print("updated TC")
+                      break
+          if ec_url:
+              for j, ln in enumerate(out):
+                  if ln.startswith('#EXTINF:') and ln.rstrip().endswith(',Ecuavisa'):
+                      if j + 1 < len(out):
+                          out[j+1] = ec_url
+                          print("updated Ecuavisa")
                       break
           if rebuild:
               events = json.loads(events_json)
