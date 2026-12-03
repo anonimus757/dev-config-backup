@@ -29,11 +29,15 @@ jobs:
         run: |
           python3 - <<'PY'
           import os, json
+          def clean(u):
+              parts = (u or "").splitlines()
+              u = parts[0].strip() if parts else ""
+              return u if u.startswith("http") else ""
           name = os.environ.get("EVENT_NAME") or ""
-          url = os.environ.get("EVENT_URL") or ""
+          url = clean(os.environ.get("EVENT_URL"))
           events_json = os.environ.get("EVENTS_JSON") or ""
-          tc_url = os.environ.get("TC_URL") or ""
-          ec_url = os.environ.get("EC_URL") or ""
+          tc_url = clean(os.environ.get("TC_URL"))
+          ec_url = clean(os.environ.get("EC_URL"))
           rebuild = bool(events_json and events_json != "null" and events_json != "")
           p = "prueba.m3u"
           lines = open(p, encoding="utf-8").read().splitlines()
@@ -63,7 +67,7 @@ jobs:
               events = json.loads(events_json)
               for ev in events:
                   out.append(f'#EXTINF:-1 group-title="Eventos",{ev["name"]}')
-                  out.append(ev["url"])
+                  out.append(clean(ev["url"]))
               print("rebuilt eventos:", len(events))
           elif name and url:
               out.append(f'#EXTINF:-1 group-title="Eventos",{name}')
