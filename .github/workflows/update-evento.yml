@@ -48,7 +48,7 @@ jobs:
           tsubasa_url = clean(os.environ.get("TSUBASA_URL"))
           rebuild = bool(events_json and events_json != "null" and events_json != "")
           p = "prueba.m3u"
-          lines = open(p, encoding="utf-8").read().splitlines()
+          lines = open(p, encoding="utf-8-sig").read().splitlines()
           out = []
           i = 0
           while i < len(lines):
@@ -109,7 +109,7 @@ jobs:
               out.append(f'#EXTINF:-1 group-title="Eventos",{name}')
               out.append(url)
               print("updated", name)
-          open(p, "w", encoding="utf-8").write("\n".join(out) + "\n")
+          open(p, "w", encoding="utf-8-sig").write("\n".join(out) + "\n")
           PY
       - name: Commit
         run: |
