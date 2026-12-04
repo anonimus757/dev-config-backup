@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
+﻿#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
 #EXTINF:-1 tvg-id="Canal.TC.Televisión.ec" group-title="🇪🇨 | ECUADOR" tvg-logo="https://www.ecuaplay.online/imagen/tc.jpg",TC Televisión
 https://cdndirector.dailymotion.com/cdn/live/video/x7wijay.m3u8?sec=JTZBVFwSAiqyn1t_eF3lV02h_NZ5jN4w-aonAZREl9idHv9ILv-gm9wOKAyFASy0CcfzAEjL4k28qkLPnJPBRPDKgc2cH4Ivfj76Deobpao&dmTs=53799&dmV1st=0CEDB8B6FBEE1B3489DA61ECAF40EFA9
 #EXTINF:-1 tvg-id="Canal.Ecuavisa.(Ecuador).ec" group-title="🇪🇨 | ECUADOR" tvg-logo="https://www.ecuaplay.online/imagen/ecuavisa.jpg",Ecuavisa
