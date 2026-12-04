@@ -19,6 +19,8 @@ https://stream.esradioecuador.com/hls-abr/stream_720p.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal.5.de.México.(XHGC).mx" group-title="🇲🇽 | MÉXICO",Canal 5
 https://12.ftlly.com:443/canal5/mono.m3u8?token=13cb46c97df8feced83fbf3da155a1c9a3443814-f8-1796369904-1796351904
+#EXTINF:-1 group-title="🧒 | KIDS" tvg-logo="https://images.pluto.tv/channels/6254598f5083f800076d8563/colorLogoPNG.png",Bob Esponja
+https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/6254598f5083f800076d8563/master.m3u8?advertisingId=&appName=web&appVersion=unknown&appStoreUrl=&architecture=&buildVersion=&clientTime=0&deviceDNT=0&deviceId=e49181a9-20bc-4607-88fa-a6fbb74016a3&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&sid=2645d73f-c070-4d4c-9494-1285bb7e43b9&userId=&serverSideAds=true
 #EXTINF:-1 group-title="Eventos",⏰ | 10:00 Monterrey vs Chivas (TUDN USA HD)
 https://bmf0aw9u.fubo18.com:443/foxone1/mono.m3u8?token=bfcc8ea31f196a7aa20b1a580e82fb512d953639-33-1796370304-1796352304
 #EXTINF:-1 group-title="Eventos",⏰ | 10:00 Monterrey vs Chivas (Azteca 7)
