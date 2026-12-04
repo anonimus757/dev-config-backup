@@ -1,8 +1,8 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
 #EXTINF:-1 tvg-id="Canal.TC.Televisión.ec" group-title="🇪🇨 | ECUADOR" tvg-logo="https://www.ecuaplay.online/imagen/tc.jpg",TC Televisión
-https://cdndirector.dailymotion.com/cdn/live/video/x7wijay.m3u8?sec=mTkv5prik9IN6TuJ1gewLIsvl3qTt3RKDkBgN8Ukim4B-Vc4ehn7uMzHetV-0KLNyhl0sw_s75-R5tL42q4aCEW3UJ39-MJudSxTZfN3eE4&dmTs=752211&dmV1st=C53D864FF8317D315C8BBB8613BD8AAE
+https://cdndirector.dailymotion.com/cdn/live/video/x7wijay.m3u8?sec=cIc001Ba_5kS-sKmYOv0k-1scPONyI6japfD8XH7XDLpqwEztnf8L7Yrvq3BSEwqynzMX5ktYDxUhNzDQ6KmhVteTqhmNKP7a0xlcdPktGQ&dmTs=931245&dmV1st=39D22C63EC19AA0F511E11971540EAAC
 #EXTINF:-1 tvg-id="Canal.Ecuavisa.(Ecuador).ec" group-title="🇪🇨 | ECUADOR" tvg-logo="https://www.ecuaplay.online/imagen/ecuavisa.jpg",Ecuavisa
-https://jireh-6-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/ecuavisa/livestream0/chunks.m3u8?dpssid=ea7f0956d54948d0a6bfffc9&sid=693a205040c071e8aed003e7&ndvc=1
+https://jireh-6-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/ecuavisa/livestream0/chunks.m3u8?dpssid=c8f92e6b9b1e341e4d1d8d6f&sid=459099ad863598b6820de755&ndvc=1
 #EXTINF:-1 tvg-id="Canal.Ecuavisa.(Ecuador).ec" group-title="🇪🇨 | ECUADOR" tvg-logo="https://www.ecuaplay.online/imagen/ecuavisa.jpg",Ecuavisa Play
 https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
 #EXTINF:-1 group-title="🇪🇨 | ECUADOR" tvg-logo="https://www.ecuaplay.online/imagen/teleamazonas.png",Teleamazonas
@@ -18,7 +18,7 @@ https://stream.esradioecuador.com/hls-abr/stream_720p.m3u8
 #EXTINF:-1 group-title="🇪🇨 | ECUADOR" tvg-logo="https://raw.githubusercontent.com/anonimus757/dev-config-backup/main/el-chavo-tv-logo.png",El Chavo TV
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal.5.de.México.(XHGC).mx" group-title="🇲🇽 | MÉXICO",Canal 5
-https://12.ftlly.com:443/canal5/mono.m3u8?token=13cb46c97df8feced83fbf3da155a1c9a3443814-f8-1796369904-1796351904
+https://12.ftlly.com:443/canal5/mono.m3u8?token=7e8996e7b6ae1427bdeb5a686cfe04949c747330-a8-1796371723-1796353723
 #EXTINF:-1 group-title="🧒 | KIDS" tvg-logo="https://images.pluto.tv/channels/6254598f5083f800076d8563/colorLogoPNG.png",Bob Esponja
 https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/6254598f5083f800076d8563/master.m3u8?advertisingId=&appName=web&appVersion=unknown&appStoreUrl=&architecture=&buildVersion=&clientTime=0&deviceDNT=0&deviceId=e49181a9-20bc-4607-88fa-a6fbb74016a3&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&sid=2645d73f-c070-4d4c-9494-1285bb7e43b9&userId=&serverSideAds=true
 #EXTINF:-1 group-title="Eventos",⏰ | 10:00 Monterrey vs Chivas (TUDN USA HD)
