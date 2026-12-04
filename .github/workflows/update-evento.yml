@@ -1,3 +1,4 @@
+---
 name: Update Evento
 on:
   repository_dispatch:
@@ -27,6 +28,8 @@ jobs:
           EC_URL: ${{ github.event.client_payload.ecuavisa_url }}
           C5_URL: ${{ github.event.client_payload.canal5_url }}
           BOB_URL: ${{ github.event.client_payload.bob_url }}
+          PADRINOS_URL: ${{ github.event.client_payload.padrinos_url }}
+          TSUBASA_URL: ${{ github.event.client_payload.tsubasa_url }}
         run: |
           python3 - <<'PY'
           import os, json
@@ -41,6 +44,8 @@ jobs:
           ec_url = clean(os.environ.get("EC_URL"))
           c5_url = clean(os.environ.get("C5_URL"))
           bob_url = clean(os.environ.get("BOB_URL"))
+          padrinos_url = clean(os.environ.get("PADRINOS_URL"))
+          tsubasa_url = clean(os.environ.get("TSUBASA_URL"))
           rebuild = bool(events_json and events_json != "null" and events_json != "")
           p = "prueba.m3u"
           lines = open(p, encoding="utf-8").read().splitlines()
@@ -79,6 +84,20 @@ jobs:
                       if j + 1 < len(out):
                           out[j+1] = bob_url
                           print("updated Bob Esponja")
+                      break
+          if padrinos_url:
+              for j, ln in enumerate(out):
+                  if ln.startswith('#EXTINF:') and 'Padrinos Mágicos' in ln:
+                      if j + 1 < len(out):
+                          out[j+1] = padrinos_url
+                          print("updated Padrinos Mágicos")
+                      break
+          if tsubasa_url:
+              for j, ln in enumerate(out):
+                  if ln.startswith('#EXTINF:') and 'Captain Tsubasa' in ln:
+                      if j + 1 < len(out):
+                          out[j+1] = tsubasa_url
+                          print("updated Captain Tsubasa")
                       break
           if rebuild:
               events = json.loads(events_json)
