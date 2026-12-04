@@ -15,22 +15,18 @@ https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 https://stream.esradioecuador.com/hls-abr/stream_720p.m3u8
 #EXTINF:-1 group-title="🇪🇨 | ECUADOR" tvg-logo="https://raw.githubusercontent.com/anonimus757/dev-config-backup/main/el-chavo-tv-logo.png",El Chavo TV
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
-#EXTINF:-1 group-title="Eventos",⏰ | 4:00 Coquimbo Unido vs Universidad de Chile (TNT Sports Chile)
-https://b2ZmaWNpYWw.fubo18.com:443/tntsportschile/mono.m3u8?token=70540dd789ee29a6ffbefe8841664b4d71885764-3c-1796355904-1796337904
-#EXTINF:-1 group-title="Eventos",⏰ | 4:00 Deportivo San Pedro vs Mixco (FOX Deportes)
-https://c2f2zq.fubo18.com:443/foxdeportes/mono.m3u8?token=5ca861d581f2a0185abf2256188bade9e6648910-65-1796355905-1796337905
 #EXTINF:-1 group-title="Eventos",⏰ | 6:00 Liverpool de Montevideo vs Peñarol (Disney+)
-https://ym9yzq.fubo18.com:443/disney2/mono.m3u8?token=3659e001ce19fed2155d53eef29d72d9f9d0efc3-de-1796355907-1796337907
+https://ym9yzq.fubo18.com:443/disney2/mono.m3u8?token=18797ab2208416438b861a4746a213df8bd5e08c-b1-1796359504-1796341504
 #EXTINF:-1 group-title="Eventos",⏰ | 10:00 Monterrey vs Chivas (TUDN USA HD)
-https://c2f2zq.fubo18.com:443/foxone1/mono.m3u8?token=0dda77945c87002a62a8bb22aa5703836e5a8fe3-10-1796355909-1796337909
+https://c2f2zq.fubo18.com:443/foxone1/mono.m3u8?token=70cdae868b03c6c95f7605cc7f8a34cd08b177b0-75-1796359505-1796341505
 #EXTINF:-1 group-title="Eventos",⏰ | 10:00 Monterrey vs Chivas (Azteca 7)
-https://dglvz29s.fubo18.com:443/azteca7/mono.m3u8?token=473558efc9a34ccb76f5ccaae08a34b350a90710-a-1796355910-1796337910
+https://y2fzdgxl.fubo18.com:443/azteca7/mono.m3u8?token=e428f57bb964e5ba40f717001ad5bbba93767135-22-1796359506-1796341506
 #EXTINF:-1 group-title="Eventos",⏰ | 10:00 Monterrey vs Chivas (Azteca Deportes)
-https://yxdlc29tzq.fubo18.com:443/azteca_deportes/mono.m3u8?token=883dd9a12fa05f4b36c61ff3caa63717814211de-a7-1796355911-1796337911
+https://bmf0aw9u.fubo18.com:443/azteca_deportes/mono.m3u8?token=093849c8ecb9a9c2b15252d36c8d3c61fa824dc5-47-1796359507-1796341507
 #EXTINF:-1 group-title="Eventos",⏰ | 10:00 Monterrey vs Chivas (TUDN USA)
-https://dglvz29s.fubo18.com:443/tudn/mono.m3u8?token=f25d4e6a3bf6044f15738bb28f394daf6708ca7d-d3-1796355912-1796337912
+https://a2lja3m.fubo18.com:443/tudn/mono.m3u8?token=e6e357dfeae53d3bb0d6a3ece3067462a0ba2ffa-28-1796359509-1796341509
 #EXTINF:-1 group-title="Eventos",⏰ | 10:00 Monterrey vs Chivas (Canal 5 MX)
-https://dglvz29s.fubo18.com:443/canal5/mono.m3u8?token=1c38a74e2adccb1b099e0516f97d736096f51a45-3b-1796355914-1796337914
+https://ewvz.fubo18.com:443/canal5/mono.m3u8?token=de473330a798956d8933293e292faa7ee6670620-e0-1796359510-1796341510
 #EXTINF:-1 group-title="Eventos",🔶 | FINALIZADO Italia Sub-17 vs Bélgica Sub-17 (Fox Sports 2 USA)
 https://ym9yzq.fubo18.com:443/foxsports2_usa/mono.m3u8?token=376f2e47241b0205d3bf13d9e24236dd7268fd41-e4-1796327106-1796309106
 #EXTINF:-1 group-title="Eventos",🔶 | FINALIZADO Italia Sub-17 vs Bélgica Sub-17 (DSPORTS)
@@ -109,3 +105,7 @@ https://65.envivosenhd.beer:443/eventos1/mono.m3u8?token=86bc282f47844b2a6b54367
 https://65.envivosenhd.beer:443/espnplus5/mono.m3u8?token=e75b6da0f9d470ecad133ab22069d84e6b2cd70d-3b-1796352317-1796334317
 #EXTINF:-1 group-title="Eventos",🔶 | FINALIZADO Amorebieta vs Osasuna (ESPNPLUS4)
 https://65.envivosenhd.beer:443/espnplus4/mono.m3u8?token=e7ab8530fcdf59528b47dfbfbf9eaef050e4fa81-28-1796352317-1796334317
+#EXTINF:-1 group-title="Eventos",🔶 | FINALIZADO Coquimbo Unido vs Universidad de Chile (TNT Sports Chile)
+https://b2ZmaWNpYWw.fubo18.com:443/tntsportschile/mono.m3u8?token=70540dd789ee29a6ffbefe8841664b4d71885764-3c-1796355904-1796337904
+#EXTINF:-1 group-title="Eventos",🔶 | FINALIZADO Deportivo San Pedro vs Mixco (FOX Deportes)
+https://c2f2zq.fubo18.com:443/foxdeportes/mono.m3u8?token=5ca861d581f2a0185abf2256188bade9e6648910-65-1796355905-1796337905
