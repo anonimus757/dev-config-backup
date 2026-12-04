@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz"
+#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
 #EXTINF:-1 tvg-id="Canal.TC.Televisión.ec" group-title="🇪🇨 | ECUADOR" tvg-logo="https://www.ecuaplay.online/imagen/tc.jpg",TC Televisión
 https://cdndirector.dailymotion.com/cdn/live/video/x7wijay.m3u8?sec=YwbjPTso_JqUXKs5HkLNd23jFpNVR3dtSKETJxlyOrrCURPfur8HyWzuQWflC_RidbpSks7yWxSqsTwmMFinaIyO2DRdZuYN37mIxugKftk&dmTs=76712&dmV1st=38959DC0F4A643F693578550550EC4AB
 #EXTINF:-1 tvg-id="Canal.Ecuavisa.(Ecuador).ec" group-title="🇪🇨 | ECUADOR" tvg-logo="https://www.ecuaplay.online/imagen/ecuavisa.jpg",Ecuavisa
@@ -17,6 +17,8 @@ https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 https://stream.esradioecuador.com/hls-abr/stream_720p.m3u8
 #EXTINF:-1 group-title="🇪🇨 | ECUADOR" tvg-logo="https://raw.githubusercontent.com/anonimus757/dev-config-backup/main/el-chavo-tv-logo.png",El Chavo TV
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal.5.de.México.(XHGC).mx" group-title="🇲🇽 | MÉXICO",Canal 5
+https://11.ftlly.com:443/canal5/mono.m3u8?token=5d9cf280f9bae6183deb557d719912563a878a1d-30-1796368815-1796350815
 #EXTINF:-1 group-title="Eventos",⏰ | 10:00 Monterrey vs Chivas (TUDN USA HD)
 https://bgvnzw5k.fubo18.com:443/foxone1/mono.m3u8?token=fa12382503979f43f75c855801d31463f47ce012-a0-1796366710-1796348710
 #EXTINF:-1 group-title="Eventos",⏰ | 10:00 Monterrey vs Chivas (Azteca 7)
