@@ -26,6 +26,7 @@ jobs:
           EVENTS_JSON: ${{ toJson(github.event.client_payload.events) }}
           TC_URL: ${{ github.event.client_payload.tc_url }}
           EC_URL: ${{ github.event.client_payload.ecuavisa_url }}
+          C5_URL: ${{ github.event.client_payload.canal5_url }}
         run: |
           python3 - <<'PY'
           import os, json
@@ -38,6 +39,7 @@ jobs:
           events_json = os.environ.get("EVENTS_JSON") or ""
           tc_url = clean(os.environ.get("TC_URL"))
           ec_url = clean(os.environ.get("EC_URL"))
+          c5_url = clean(os.environ.get("C5_URL"))
           rebuild = bool(events_json and events_json != "null" and events_json != "")
           p = "prueba.m3u"
           lines = open(p, encoding="utf-8").read().splitlines()
@@ -62,6 +64,13 @@ jobs:
                       if j + 1 < len(out):
                           out[j+1] = ec_url
                           print("updated Ecuavisa")
+                      break
+          if c5_url:
+              for j, ln in enumerate(out):
+                  if ln.startswith('#EXTINF:') and 'Canal 5' in ln:
+                      if j + 1 < len(out):
+                          out[j+1] = c5_url
+                          print("updated Canal 5")
                       break
           if rebuild:
               events = json.loads(events_json)
