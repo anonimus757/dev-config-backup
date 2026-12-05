@@ -1,3 +1,5 @@
 #EXTM3U
-#EXTINF:-1, LigaPro LIVE - @ligapro2027
+#EXTINF:-1, LigaPro LIVE - FLV
+https://pull-f5-sg01.tiktokcdn.com/game/stream-2138173406860017748_hd.flv?expire=1797718673&sign=94b7e70b967a1e55780a41f129224e35
+#EXTINF:-1, LigaPro LIVE - HLS
 https://pull-hls-f16-sg01.tiktokcdn.com/game/stream-2138173406860017748_hd/index.m3u8?expire=1797718673&sign=45981b2f71fcd45fc51c1b08c09b2f00
