@@ -295,5 +295,5 @@ http://181.119.177.253:8000/play/a01e/index.m3u8
 http://190.108.83.69:8000/play/a08g/index.m3u8
 #EXTINF:-1 group-title="🇪🇨 | ECUADOR" tvg-logo="https://i.imgur.com/Wj5ZaJw.png",ECDF HD
 http://200.24.131.229:18080/play/a0bi/index.m3u8
-#EXTINF:-1 group-title="🐝 | KIDS",BITME
+#EXTINF:-1 group-title="🐝 | KIDS" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/BitMe_logo.svg/500px-BitMe_logo.svg.png",BITME
 http://181.78.8.199:8000/play/a0ga/index.m3u8
