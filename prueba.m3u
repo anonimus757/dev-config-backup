@@ -289,5 +289,5 @@ https://yxdlc29tzq.fubo18.com:443/disney17/mono.m3u8?token=03d8ba6030a472db2ee3f
 http://190.108.83.69:8000/play/a03x/index.m3u8
 #EXTINF:-1 group-title="🇲🇽 | MÉXICO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_de_Azteca_7_2024.png",Azteca 7
 http://201.174.175.3:8000/play/a0kl/index.m3u8
-#EXTINF:-1 group-title="🐝 | KIDS",Cartoonito
+#EXTINF:-1 group-title="🐝 | KIDS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a5/Cartoonito_-_Logo_2021.svg",Cartoonito
 http://181.119.177.253:8000/play/a01e/index.m3u8
