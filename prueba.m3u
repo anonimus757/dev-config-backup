@@ -291,5 +291,5 @@ http://190.108.83.69:8000/play/a03x/index.m3u8
 http://201.174.175.3:8000/play/a0kl/index.m3u8
 #EXTINF:-1 group-title="🐝 | KIDS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a5/Cartoonito_-_Logo_2021.svg",Cartoonito
 http://181.119.177.253:8000/play/a01e/index.m3u8
-#EXTINF:-1 group-title="🐝 | KIDS",Cartoon Network
+#EXTINF:-1 group-title="🐝 | KIDS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/Cartoon_Network_2010_logo.svg",Cartoon Network
 http://190.108.83.69:8000/play/a08g/index.m3u8
