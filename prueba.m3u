@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-id="Canal.TC.Televisión.ec" group-title="🇪🇨 | ECUADOR" tvg-logo="https://www.ecuaplay.online/imagen/tc.jpg",TC Televisión
 https://cdndirector.dailymotion.com/cdn/live/video/x7wijay.m3u8?sec=x7aJnnUu1CYYP3ZEHSd5YKZxUUry2xB8WFbk8yr9pNgGHd3Ku6xoH2uF4_sHyrX4cy2E7OPGyLrLEI5ewZ3FtQ9QNcv9ccA6XYyJxhDUNsE&dmTs=492545&dmV1st=CC9CCD4B8F8903305CF5E494A99FE259
 #EXTINF:-1 tvg-id="Canal.Ecuavisa.(Ecuador).ec" group-title="🇪🇨 | ECUADOR" tvg-logo="https://www.ecuaplay.online/imagen/ecuavisa.jpg",Ecuavisa
-https://jireh-5-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/ecuavisa/livestream0/chunks.m3u8?dpssid=90713e4da6d310b30d3dceb9&sid=da11ef0ef8e43b6d866512ba&ndvc=1
+https://jireh-9-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/ecuavisa/livestream0/chunks.m3u8?dpssid=11e8d8a821a87e85a4f5eb8a&sid=684de42c38dab547de9ae1b8&ndvc=1
 #EXTINF:-1 tvg-id="Canal.Ecuavisa.(Ecuador).ec" group-title="🇪🇨 | ECUADOR" tvg-logo="https://www.ecuaplay.online/imagen/ecuavisa.jpg",Ecuavisa Play
 https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
 #EXTINF:-1 group-title="🇪🇨 | ECUADOR" tvg-logo="https://www.ecuaplay.online/imagen/teleamazonas.png",Teleamazonas
